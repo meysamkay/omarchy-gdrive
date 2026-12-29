@@ -1,0 +1,6 @@
+{
+  "schemaVersion":1,"id":"meysam.gdrive","name":"Google Drive","version":"1.0.1",
+  "author":"meysamkay","description":"Track pending uploads and conflicts in Google Drive Mount. Requires the companion app.","kinds":["bar-widget"],
+  "entryPoints":{"barWidget":"BarWidget.qml"},
+  "barWidget":{"displayName":"Google Drive","description":"Track pending uploads and conflicts in Google Drive Mount. Requires the companion app.","category":"Tools","allowMultiple":false,"defaultSection":"right"}
+}

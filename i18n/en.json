@@ -1,0 +1,13 @@
+{
+  "tooltipTitle": "Google Drive",
+  "tooltipEmpty": "No Google Drive accounts yet \u2014 click to add one",
+  "mounted": "mounted",
+  "disconnected": "disconnected",
+  "pending": {
+    "one": "%1 pending upload",
+    "other": "%1 pending uploads"
+  },
+  "conflict": "conflict copy saved",
+  "stale": "Drive status is out of date. Open the dashboard to check.",
+  "unknown": "upload status unknown"
+}
